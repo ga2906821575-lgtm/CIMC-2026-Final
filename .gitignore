@@ -1,0 +1,52 @@
+# Keil / GD32 IDE build output
+*.bak
+*.lst
+*.map
+*.lnp
+*.plg
+*.tmp
+*.axf
+*.hex
+*.bin
+*.elf
+*.d
+*.o
+*.pbi
+*.pbi~
+*.crf
+*.dep
+*.htm
+*.lst
+*.sct
+*.icf
+
+# Project files
+*.uvguix*
+*.uvoptx
+*.uvproj
+*.uvprojx
+*.launch
+*.project
+*.cproject
+
+# Debug
+*.dbgconf
+*.ini
+*.map
+
+# Listings & Objects
+Listings/
+Objects/
+project/Listings/
+project/Objects/
+
+# Large media files (excluded from git)
+*.mp4
+*.pdf
+*.pptx
+*.zip
+*.srt
+
+# OS files
+Thumbs.db
+.DS_Store
